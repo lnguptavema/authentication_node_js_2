@@ -2,7 +2,7 @@ POST http://localhost:3000/api/v1/loans
 Content-Type: application/json
 
 {
-  "customer_id": "CUST005",
+  "customer_id": "CUST009",
   "loan_amount": 100000,
   "loan_period_years": 5,
   "interest_rate_yearly": 7.5
